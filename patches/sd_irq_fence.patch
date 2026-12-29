@@ -1,0 +1,30 @@
+# SD/eMMC: end buffer ownership when a transfer returns (mod00, both slots).
+#
+# The controller record (0x0300e658 + 36 * slot: +12 index, +16 word count,
+# +20 buffer) outlives FUN_03061aac. After an error, timeout or card removal,
+# a late RX-ready IRQ made FUN_03061844 store 16 FIFO words (64 bytes) through
+# the old buffer pointer. Invariant: outside a transfer, index == count.
+# In-place code only: no table, RAM or code cave is used.
+# Regression: tools/test_sd_fence.py
+
+# RX-ready IRQ: store only if index + 16 <= count. Otherwise drain the same
+# 16 words into the unused stack just below SP, so the IRQ still clears.
+#   movs r6,#16; lsls r1,r1,#26; bpl end; ldmia.w r0,{r1,r2,r7}
+#   add.w r7,r7,r1,lsl#2; adds r1,#16; cmp r1,r2
+#   ite ls; strls r1,[r0]; subhi.w r7,sp,#64
+#   movs r1,#15; 1: ldr r2,[r3]; str.w r2,[r7],#4; subs r1,#1; bcs 1b
+#   movs r1,#32; str r1,[r4,#68]
+0:03061868:1026890611d590e8860007eb81071031914294bf0160adf140070f211a6847f8042b0139fad220216164
+# Setup: buffer, count, then index = 0. An IRQ in between sees either the old
+# closed state or an index that is inside the new buffer.
+0:03061b7c:4fea9a02129979613a610022fa60
+# Same checks as stock (bits 6 and 1 of status when clock > 400 kHz), then the
+# common exit: ldr r1,[r7,#16]; str r1,[r7,#12]  (index = count)
+0:03061d82:b0f5c87f07d90098410648bf102502d4810748bf08253969f96000bf
+# Every early return goes through that exit.
+0:03061b1a:40f03d81
+0:03061b38:40f02e81
+0:03061c38:aee0
+0:03061c6c:94e0
+0:03061d50:22d1
+0:03061d80:0ae0

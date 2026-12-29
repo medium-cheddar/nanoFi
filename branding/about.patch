@@ -1,0 +1,2 @@
+# Mod32 version literal has a 16-byte UTF-16 slot. Use all 16 bytes explicitly.
+32:0307e5b4:6e0061006e006f004600690039000000

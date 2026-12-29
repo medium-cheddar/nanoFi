@@ -1,0 +1,3 @@
+# Lyrics lookup: reject a missing native track name before directory traversal.
+# The comparator uses the complete extensionless name.
+27:0307b01e:002855d0

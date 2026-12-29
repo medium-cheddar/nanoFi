@@ -1,0 +1,25 @@
+# Recent Albums: Media Library menu label (the menu entry itself is in
+# library_menu.patch, its dispatcher case in library_menu_40_mod22_dispatch.S).
+
+# String 0x8a ("Bluetooth Not Paired", unused: no Bluetooth hardware; V1.7.0 id 0x87) -> label.
+lang:8a:zh-cn:u"最近专辑"
+lang:8a:zh-tw:u"最近專輯"
+lang:8a:en:u"Recent Albums"
+lang:8a:ja:u"最近のアルバム"
+lang:8a:ko:u"최근 앨범"
+lang:8a:fr:u"Albums récents"
+lang:8a:de:u"Neueste Alben"
+lang:8a:it:u"Album recenti"
+lang:8a:es:u"Álbumes recientes"
+lang:8a:pt:u"Álbuns recentes"
+lang:8a:ru:u"Недавние альбомы"
+lang:8a:sv:u"Senaste album"
+lang:8a:th:u"อัลบั้มล่าสุด"
+lang:8a:pl:u"Ostatnie albumy"
+lang:8a:da:u"Seneste album"
+lang:8a:nl:u"Recente albums"
+lang:8a:el:u"Πρόσφατα άλμπουμ"
+lang:8a:cs:u"Nedávná alba"
+lang:8a:tr:u"Son albümler"
+lang:8a:he:u"אלבומים אחרונים"
+lang:8a:ar:u"الألبومات الأخيرة"

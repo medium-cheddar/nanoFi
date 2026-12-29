@@ -1,0 +1,25 @@
+# Use dormant recording descriptors, as in SNOWYDAY's V3 settings extension.
+langhdr:124:0e:04002501280130011301
+langhdr:130:0a:1301
+langhdr:113:02:2401030015013001ffffffff04001501160117011801ffffffffffff
+langhdr:115:02:13010000ffffffff160117000000
+langhdr:116:02:13010100ffff1501170118000000
+langhdr:117:02:13010200ffff1601180119000000
+langhdr:118:02:13010300ffff1701ffff1a000000
+lang:113:*:u"Startup"
+lang:115:*:u"nanoFi"
+lang:116:*:u"Walkman"
+lang:117:*:u"SnowSky"
+lang:118:*:u"Off"
+
+# Retire the UART log references before reusing their strings for dispatch.
+32:0307ae24:00bf00bf00bf
+32:0307c29e:00bf00bf00bf
+32:0307b3aa:39e700bf
+32:0307d0f6:fff781ba
+
+# Keep initial OLED setup, then dispatch the chosen startup animation.
+0:030505fa:00bf00bf00bf
+
+# Retire the stock UART-only display dump at its original entry.
+0:03051876:7047

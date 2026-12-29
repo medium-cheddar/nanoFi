@@ -1,0 +1,3 @@
+# The PEQ preview setter is two bytes shorter than the gapless setter.
+# Fall through into the display helper at 0x0307b2d8 in the combined build.
+32:0307b2d6:00bf

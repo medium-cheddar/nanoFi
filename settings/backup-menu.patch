@@ -1,0 +1,15 @@
+# Append the settings actions after the nine stock System Settings rows.
+# None of the four reused text records is a child in the stock menu.
+langhdr:123:0e:0b0024013601430146015c015d015e015f0160018b000800
+langhdr:160:0a:8b00
+langhdr:8b:02:23010900ffff60010800ffff0000
+lang:8b:*:u"Backup Settings"
+langhdr:8:02:23010a0070008b00ffffffff020070007c00
+lang:8:*:u"Restore Settings"
+langhdr:70:02:08000000ffffffff7c00ffff0000
+lang:70:*:u"Cancel"
+langhdr:7c:02:08000100ffff7000ffffffff0000
+lang:7c:*:u"Restore and Reboot"
+lang:71:*:u"Backup saved"
+lang:73:*:u"Settings failed"
+lang:7e:*:u"Stop playback"

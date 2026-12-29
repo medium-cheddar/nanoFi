@@ -1,0 +1,11 @@
+# Drop the Play-hold alias of native Back. Keep Play release actions,
+# Power's Back dispatch, and the scanner/recovery paths.
+21:0307b162:00bf
+22:0307b3f2:00bf
+23:0307cd10:00bf00bf
+32:0307b6ec:00bf00bf
+32:0307daaa:00bf
+32:0307dde8:00bf
+32:0307e078:00bf
+# Settings also exits to Home on the native Play-repeat event (flag 10).
+32:0307ae6e:00bf

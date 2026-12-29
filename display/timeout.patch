@@ -1,0 +1,27 @@
+# Preserve the stock timeout encodings for 15/30/60 and Always On.
+# Legacy longer values 3/4/5 now use 60 s. Index 7 adds 10 s.
+# The OLED init jump at 0x0307a142 skips the table through 0x0307a171.
+0:0306ab04:4cA10703
+4:0307a14c:0f001e003c003c003c003c0000000a00
+1:0307ad86:072a
+langhdr:128:0e:050029012a012b012c012f01ffffffff
+langhdr:12c:0a:2f01
+langhdr:12f:04:0400
+langhdr:12f:08:2c01
+lang:129:*:u"10 s"
+lang:12a:*:u"15 s"
+lang:12b:*:u"30 s"
+lang:12c:*:u"60 s"
+
+# Brightness restore limit and two additional stock leaf dispatch entries.
+# Row 8 uses the dormant Calculator slot. Shuffle owns 0x85.
+1:0307ad60:072a
+32:0307d11e:9a9a
+langhdr:130:0e:0800310132013301340135012d012e018b00
+langhdr:135:0a:2d01
+langhdr:12d:02:30010500ffff35012e013600
+langhdr:12e:02:30010600ffff2d018b003700
+langhdr:8b:02:30010700ffff2e01ffff3800
+lang:12d:*:u"6"
+lang:12e:*:u"7"
+lang:8b:*:u"8"

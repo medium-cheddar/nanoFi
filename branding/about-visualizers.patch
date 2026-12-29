@@ -1,0 +1,6 @@
+# Keep native About interaction and replace its row setup in about-rows.S.
+32:0307e3b6:1aa0
+32:0307e420:u"Hardware: "
+32:0307e58c:u"Software: "
+32:0307e5b0:u"0.0.19"
+32:0307e5ec:u"GitHub: Medium-Cheddar/nanoFi"

@@ -1,0 +1,4 @@
+# Native version migration clears the former Gapless byte in the SAVE copy.
+# Named PEQ owns it as the catalog row. The restore hook still range-checks it,
+# and Reset All Settings and the explicit Off selection still clear it.
+1:0307aa3e:aff30080

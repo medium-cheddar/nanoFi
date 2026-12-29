@@ -1,0 +1,27 @@
+# build output
+out/
+build/
+dist/
+
+# local reference repositories (kept outside the primary history)
+references/
+
+# extracted proprietary firmware and binary payloads
+extracted/
+firmware/
+*.bin
+*.rom
+*.fw
+
+# compiled objects and linker output
+*.o
+*.a
+*.elf
+*.map
+
+# firmware images: never commit FiiO's firmware
+*.IMG
+*.img
+__pycache__/
+.direnv/
+.DS_Store

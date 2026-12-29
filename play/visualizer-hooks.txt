@@ -1,0 +1,1 @@
+0 0306469a bl gl_viz_tap    # Core A playback IRQ, before buffer publication and DMA
