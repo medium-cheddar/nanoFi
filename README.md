@@ -4,7 +4,7 @@
 
 </div>
 
-<p align="center"><img src="./branding/promo/signature-native.gif" alt="nanoFi — Classic character. Modern fidelity." width="640"></p>
+<p align="center"><a href="https://nanofi.pages.dev/"><img src="./branding/promo/readme/hero-original.gif" alt="nanoFi — Classic character. Modern fidelity. Animated native OLED Signature." width="800"></a></p>
 
 <div align="center">
 
@@ -18,7 +18,7 @@
 
 ## Why nanoFi?
 
-I grew up with Walkman and MiniDisc players in the ’90s, and I still love them. Buttons you can find without looking, tiny displays, and music that doesn't come with notifications.
+I grew up with NES, Walkmans and MiniDiscs in the ’80s and ’90s, and I've never quite gotten over them. Buttons you can find without looking, tiny displays, and music that doesn't come with notifications.
 
 I also love my IEMs. I wanted to carry my own tuning profiles, listen longer and get straight to my music.
 
@@ -44,7 +44,7 @@ PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample
 
 ## Make it yours.
 
-<p align="center"><img src="./branding/promo/readme/meters.png" alt="Level, Needle VU and Spectrum — native OLED artwork and representative playback states" width="720"></p>
+<p align="center"><img src="./branding/promo/readme/meters.gif" alt="Level, Needle VU and Spectrum — native OLED artwork and representative playback states" width="760"></p>
 
 - **Level:** stereo sample peaks, −40 to 0 dBFS, with peak hold.
 - **Needle VU:** independent RMS meters, with 0 VU referenced to a −9 dBFS sine. A little nod to classic audio equipment.
@@ -54,6 +54,12 @@ PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample
 
 <p align="center"><img src="./branding/promo/readme/audio-badges.png" alt="CD Quality, Lossless Audio and Hi-Res Audio — native Track Info and audio-quality badges" width="720"></p>
 
+
+**Startup in motion**
+
+<p align="center"><a href="https://nanofi.pages.dev/"><img src="./branding/promo/signature-native.gif" alt="Original nanoFi Signature startup" width="384"></a></p>
+
+<p align="center"><a href="https://nanofi.pages.dev/">Explore the startup themes and interactive OLED studio</a></p>
 
 Every pixel earns its place. No need to turn a beautiful little music player into a tiny smartphone.
 
@@ -68,7 +74,9 @@ More music, less unnecessary work.
 - Fewer repeated microSD reads when navigating your music.
 
 
-Battery-runtime gains have yet to be measured.
+<p align="center"><img src="./branding/promo/readme/clock-targets.png" alt="Stock vs nanoFi decoder clock-table targets, EQ Off; not measured battery savings" width="760"></p>
+
+Clock-table targets are inherited from NaniteCFW. Battery-runtime gains have yet to be measured.
 
 ## Less waiting. More listening.
 
@@ -123,6 +131,8 @@ To FiiO and SNOWSKY for giving us this charming little player. To Marek Pleskac 
 
 A little passion project by [medium_cheddar](https://medium-cheddar.pages.dev/).
 
-*And perhaps a little something for the curious.*
+コナミコマンド — *Konami Komando.*
+
+**IYKYK.**
 
 </div>
