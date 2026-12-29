@@ -22,7 +22,7 @@ V1 is in development. This repository publishes source only. There is no product
 - [ ] User-created startup and shutdown animations, with an accessible authoring and import workflow
 - [ ] Refined charging, USB and shutdown graphics
 - [ ] Tape Transport and Warp Starfield visual modes
-- [ ] Pixel Odyssey, subject to safe native audio and storage integration
+- [ ] Nostalgic Easter eggs
 - [ ] Further code, navigation and power optimization
 
 Some of the best things are still to come.

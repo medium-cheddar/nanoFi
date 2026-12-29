@@ -57,7 +57,7 @@ PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample
 
 **Startup in motion**
 
-<p align="center"><a href="https://nanofi.pages.dev/"><img src="./branding/promo/signature-native.gif" alt="Original nanoFi Signature startup" width="384"></a></p>
+<p align="center"><a href="https://nanofi.pages.dev/"><img src="https://nanofi.pages.dev/assets/startup-duo.gif" alt="Choose your startup — nanoFi and Walkman animation previews side by side" width="720"></a></p>
 
 <p align="center"><a href="https://nanofi.pages.dev/">Explore the startup themes and interactive OLED studio</a></p>
 
@@ -108,7 +108,7 @@ V1 is in development. This repository publishes source only. There is no product
 - [ ] User-created startup and shutdown animations, with an accessible authoring and import workflow
 - [ ] Refined charging, USB and shutdown graphics
 - [ ] Tape Transport and Warp Starfield visual modes
-- [ ] Pixel Odyssey, subject to safe native audio and storage integration
+- [ ] Nostalgic Easter eggs
 - [ ] Further code, navigation and power optimization
 
 Some of the best things are still to come.
@@ -131,7 +131,9 @@ To FiiO and SNOWSKY for giving us this charming little player. To Marek Pleskac 
 
 A little passion project by [medium_cheddar](https://medium-cheddar.pages.dev/).
 
-コナミコマンド — *Konami Komando.*
+A few nostalgic Easter eggs for those who grew up in the ’80s and ’90s.
+
+**コナミコマンド** — *Konami Komando.*
 
 **IYKYK.**
 
