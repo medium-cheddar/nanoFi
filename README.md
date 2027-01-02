@@ -10,7 +10,7 @@
 
 **Classic character. Modern fidelity.**
 
-[Explore the interactive OLED studio](https://nanofi.pages.dev/) · [Changelog](docs/CHANGELOG.md) · [PEQ guide](docs/PEQ_GUIDE.md)
+[Explore the interactive OLED studio](https://nanofi.pages.dev/) · [Installation](docs/INSTALL.md) · [Changelog](docs/CHANGELOG.md) · [PEQ guide](docs/PEQ_GUIDE.md) · [Shortcuts](docs/SHORTCUTS.md) · [Recovery](docs/RECOVERY.md)
 
 [Sound](#sound-comes-first) · [Visualizers & startup](#make-it-yours) · [Power](#the-battery-has-better-things-to-do) · [Navigation](#less-waiting-more-listening) · [Roadmap](#roadmap)
 
@@ -40,7 +40,7 @@ A little player with room for your own sound.
 - Native Graphic EQ, Custom EQ and DAC filters.
 - EQ Off for unaltered PCM on the tested paths.
 
-PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample rates bypass PEQ. A new preset takes effect on the next compatible track. Detailed settings are edited in the preset file. [PEQ guide](docs/PEQ_GUIDE.md).
+PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample rates bypass PEQ. The published development source applies a new preset on the next compatible track. RC-01 adds live switching for compatible tracks; final hardware acceptance is in progress. Detailed settings are edited in the preset file. [PEQ guide](docs/PEQ_GUIDE.md).
 
 ## Make it yours.
 
@@ -49,7 +49,9 @@ PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample
 - **Level:** stereo sample peaks, −40 to 0 dBFS, with peak hold.
 - **Needle VU:** independent RMS meters, with 0 VU referenced to a −9 dBFS sine. A little nod to classic audio equipment.
 - **Spectrum:** 12 bands driven by the decoded audio.
-- **Track Info:** CD Quality, Lossless Audio and Hi-Res Audio badges.
+- **Track Info:** CD Quality, Lossless Audio and Hi-Res Audio badges; RC-01 also adds Lossy Audio metadata where available.
+- **RC-01 Shortcuts:** hold Power for the INFO, PEQ and HOME guide. Press Previous, Next or Play while holding Power for the corresponding action. INFO requires a loaded track; ordinary navigation screens are supported in emulator testing.
+- **Native lyrics:** matching timed `.lrc` sidecars beside music files; confirmed on the RC-01 test device.
 - **Startup:** original nanoFi Signature, stock SnowSky and Off. The source includes a user-supplied custom asset slot.
 
 <p align="center"><img src="./branding/promo/readme/audio-badges.png" alt="CD Quality, Lossless Audio and Hi-Res Audio — native Track Info and audio-quality badges" width="720"></p>
@@ -86,7 +88,7 @@ nanoFi reduces repeated directory traversal when returning to a folder or choosi
 
 ## Roadmap
 
-V1 is in development. This repository publishes source only. There is no production firmware download.
+V1 is in development. RC-01 is our first community release candidate, currently in final acceptance testing. The published development source remains available; release assets will appear on [GitHub Releases](https://github.com/medium-cheddar/nanoFi/releases) when approved.
 
 ### What we have
 
@@ -99,9 +101,9 @@ V1 is in development. This repository publishes source only. There is no product
 
 ### What we want
 
-- [ ] **V1 / RC1 priority:** Instant live PEQ preset switching and On/Off during playback, without interruption.
+- [ ] **RC-01:** Complete physical validation of live PEQ switching and On/Off during compatible playback; selected emulator cases pass.
 - [ ] Native high-resolution PEQ through 192 kHz where measured DSP capacity permits; adaptive clock scaling only within verified limits.
-- [ ] Global Home and Live Stats shortcuts (Previous + Play and Previous + Next; shortest reliable hold, subject to hardware validation). Live Stats: track, format, resolution, actual PEQ status, playback time and battery percentage.
+- [ ] Final physical validation of INFO / PEQ / HOME shortcuts across ordinary screens (Power + Previous / Next / Play). Track Info remains; expanded playback Stats is deferred.
 - [ ] Controlled battery benchmarks with matched FLAC playlists, PEQ Off/On, and mixed-library real-world playback.
 - [ ] RC1 physical validation, including album/shuffle integrity, refresh animation and audio-label typography.
 - [ ] On-device PEQ adjustment
@@ -120,7 +122,7 @@ Some of the best things are still to come.
 
 ## Project details
 
-Built for the **FiiO SNOWSKY Echo Nano**, using official firmware V3.0.0 and the NaniteCFW foundation. Source and patch tooling only.
+Built for the **FiiO SNOWSKY Echo Nano**, using official firmware V3.0.0 and the NaniteCFW foundation. Development source and patch tooling are available now; see GitHub Releases for approved firmware packages when published.
 
 [Build and installation](docs/INSTALL.md) · [Full roadmap](docs/ROADMAP.md) · [Known issues](docs/KNOWN_ISSUES.md) · [Source provenance](SOURCE.md)
 

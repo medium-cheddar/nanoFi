@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Read the known issues"
+    url: "https://github.com/medium-cheddar/nanoFi/blob/main/docs/KNOWN_ISSUES.md"
+    about: "Check current limitations and avoid duplicate reports."
+  - name: "nanoFi project website"
+    url: "https://nanofi.pages.dev/"
+    about: "Project news, current release information and mailing-list signup."

@@ -1,11 +1,15 @@
 # PEQ guide
 
-V1 is in development. These steps describe preset import in the engineering firmware.
+RC-01 is undergoing final acceptance. These steps describe preset import in the release candidate; the published source is an earlier development snapshot.
 
 1. Export a compatible Equalizer APO TXT preset from Squiglink or another compatible tool, or use a verified EQB preset.
 2. Copy the file into the microSD card’s /EQ/ folder and choose its name on the Nano.
 3. Start a compatible track. The selection is retained across restarts. Select Off to bypass PEQ.
 
-The current engine uses up to ten bands and an adjustable preset preamp. Supported playback is stereo 16- or 24-bit WAV and FLAC at 44.1 or 48 kHz. Other rates bypass PEQ. Live switching, on-device adjustment and direct Squiglink Device PEQ over WebHID remain planned. A successful import does not establish that a track runs at a supported rate.
+The current engine uses up to ten Q28 parametric bands and an adjustable preset preamp. Supported playback is stereo 16- or 24-bit WAV and FLAC at 44.1 or 48 kHz. Other rates bypass PEQ. A successful import does not establish that a track runs at a supported rate. Native Graphic EQ and its factory presets are retained; expanded high-rate EQ is not qualified.
+
+RC-01 includes live preset-switching work for supported tracks. Until the final hardware check passes, do not assume that a change is applied immediately or that switching is glitch-free. Track Info indicates the active named PEQ preset when the name can be represented, PEQ ON, PEQ BYPASS, GEQ or EQ OFF as applicable.
+
+When Shortcuts are enabled, Power + Next requests PEQ in supported native contexts. INFO (Power + Previous) opens Track Info for a loaded track from supported ordinary navigation screens, including Home and Settings, while playing or paused; HOME (Power + Play) uses the native return route. Dialogs, locked/dark screens, USB and loading states are not promised shortcut support. On-device adjustment and direct Squiglink Device PEQ over WebHID remain planned.
 
 See [known issues](KNOWN_ISSUES.md) and the [roadmap](ROADMAP.md) for current verification and planned support.

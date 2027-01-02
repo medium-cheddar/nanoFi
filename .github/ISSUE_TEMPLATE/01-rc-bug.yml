@@ -1,0 +1,186 @@
+name: "RC / firmware bug report"
+description: "Report a reproducible fault with build, device, playback and test context."
+title: "[RC] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing nanoFi. One report per problem helps us reproduce and fix it.
+        Search [existing issues](https://github.com/medium-cheddar/nanoFi/issues) and [known issues](https://github.com/medium-cheddar/nanoFi/blob/main/docs/KNOWN_ISSUES.md) first.
+
+        **Stop testing immediately** if the device will not boot, recovery fails, files or settings are lost, unexpected shutdown occurs, or audio becomes dangerously loud or corrupt. Do not repeat a critical fault. Use only the recovery instructions for your exact release, if applicable.
+
+        This report is public. Do not include serial numbers, private filenames, email addresses, credentials, personal recordings, or unsanitized screenshots/logs.
+  - type: input
+    id: build
+    attributes:
+      label: "nanoFi version and build / commit"
+      description: "Copy the complete About version/build or the release tag and exact source commit if available. If unavailable, enter Unknown."
+      placeholder: "About: 0.x.x / build abc1234; RC tag v1.0.0-rc.1"
+    validations:
+      required: true
+  - type: input
+    id: image
+    attributes:
+      label: "Image or package identity (optional)"
+      description: "Public release filename and SHA-256, or Not checked. Never attach vendor firmware or private assets."
+      placeholder: "filename; SHA-256; match / mismatch / Not checked"
+  - type: input
+    id: device
+    attributes:
+      label: "Player model"
+      description: "Exact model as printed on the device or shown in About; no serial number."
+      placeholder: "FiiO SNOWSKY Echo Nano"
+    validations:
+      required: true
+  - type: input
+    id: stock
+    attributes:
+      label: "Stock firmware version / installation baseline"
+      description: "Stock version the firmware was built for or installed over; enter Unknown if unsure."
+      placeholder: "V3.0.0 / Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: "Affected area"
+      options:
+        - "Boot / install / rollback"
+        - "Playback / track changes"
+        - "PEQ / graphic EQ / EQ Off"
+        - "Library / folders / shuffle"
+        - "INFO / PEQ / HOME shortcuts"
+        - "Visualizers / Track Info / lyrics"
+        - "Display / brightness / rotation"
+        - "Power / battery / charging"
+        - "USB / storage / DAC"
+        - "Optional feature / animation"
+        - "Other / Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: "Audio format"
+      options:
+        - "WAV"
+        - "FLAC"
+        - "MP3"
+        - "Other (specify in context below)"
+        - "Not tested / Not applicable"
+        - "Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: rate
+    attributes:
+      label: "Sample rate (kHz)"
+      options:
+        - "44.1"
+        - "48"
+        - "88.2"
+        - "96"
+        - "176.4"
+        - "192"
+        - "Other (specify in context below)"
+        - "Not tested / Not applicable"
+        - "Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: depth
+    attributes:
+      label: "Bit depth (bits)"
+      options:
+        - "16"
+        - "24"
+        - "32"
+        - "Lossy format / Not applicable"
+        - "Other (specify in context below)"
+        - "Not tested"
+        - "Unknown"
+    validations:
+      required: true
+  - type: dropdown
+    id: eq
+    attributes:
+      label: "EQ state when problem occurred"
+      options:
+        - "Off"
+        - "PEQ"
+        - "Graphic EQ / Custom EQ"
+        - "Switching modes or presets"
+        - "Not tested / Not applicable"
+        - "Unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Playback, storage and screen context"
+      description: "Playing / paused / stopped, internal storage or microSD, screen name and exact shortcut/gesture, EQ preset or active band count if relevant. Include custom settings and whether this was after reboot or card refresh. Unknown / Not applicable is fine."
+      placeholder: "Normal playback → Power + Next; 24/48 WAV, PEQ 10 bands, microSD; after volume adjustment"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "Severity"
+      description: "Stop testing for critical failures; do not reproduce them just to complete this form."
+      options:
+        - "Critical — boot/recovery failure, data loss, unexpected shutdown, dangerously loud/corrupt audio"
+        - "Major — crash, freeze, dropout or important feature unusable"
+        - "Minor — cosmetic or workable issue"
+        - "Unsure"
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: "Frequency"
+      options:
+        - "Every time"
+        - "Intermittent"
+        - "Once"
+        - "Not retried for safety"
+        - "Unknown"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to reproduce"
+      description: "Numbered steps from a named screen or boot state. For a critical issue, describe the original incident only."
+      placeholder: |
+        1. Start from …
+        2. Press …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+      description: "What should happen?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior"
+      description: "What happened instead? Include any error text, timing, and whether reboot or rollback was attempted."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Optional sanitized evidence"
+      description: "Attach a photo/video or short sanitized log if helpful. Remove personal details and filenames; do not upload copyrighted media, firmware images, credentials or private assets."
+  - type: checkboxes
+    id: public_confirmation
+    attributes:
+      label: "Before submitting"
+      options:
+        - label: "I understand this is a public report and have removed personal or sensitive information."
+          required: true

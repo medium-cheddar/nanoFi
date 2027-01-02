@@ -1,6 +1,6 @@
 # Roadmap
 
-V1 is in development. This repository publishes source only. There is no production firmware download.
+V1 is in development. RC-01 is in final acceptance; development source is available and approved release assets will appear on [GitHub Releases](https://github.com/medium-cheddar/nanoFi/releases).
 
 ### What we have
 
@@ -13,9 +13,9 @@ V1 is in development. This repository publishes source only. There is no product
 
 ### What we want
 
-- [ ] **V1 / RC1 priority:** Instant live PEQ preset switching and On/Off during playback, without interruption.
+- [ ] **RC-01:** Live PEQ switching demonstrated in selected emulator tests; complete physical acceptance.
 - [ ] Native high-resolution PEQ through 192 kHz where measured DSP capacity permits; adaptive clock scaling only within verified limits.
-- [ ] Global Home and Live Stats shortcuts (Previous + Play and Previous + Next; shortest reliable hold, subject to hardware validation). Live Stats: track, format, resolution, actual PEQ status, playback time and battery percentage.
+- [ ] Final physical qualification of INFO / PEQ / HOME shortcuts (Power + Previous / Next / Play). Track Info remains in RC-01; expanded playback Stats is deferred.
 - [ ] Controlled battery benchmarks with matched FLAC playlists, PEQ Off/On, and mixed-library real-world playback.
 - [ ] RC1 physical validation, including album/shuffle integrity, refresh animation and audio-label typography.
 - [ ] On-device PEQ adjustment
