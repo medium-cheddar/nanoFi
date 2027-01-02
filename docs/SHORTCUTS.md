@@ -8,7 +8,7 @@ Hold Power briefly to display the shortcut guide. Release it to return to your n
 | Next | **PEQ** — opens the named preset picker in supported contexts. |
 | Play | **HOME** — returns to the Home screen. |
 
-INFO works through supported ordinary navigation screens with a loaded playing or paused track; there is no track information to show before a track is loaded. The Home, Files, normal Settings, About, Music Support, Now Playing and PEQ guide paths are covered by emulator checks. Final physical acceptance is pending. The shortcut guide should give way to native notices, lock and sleep. Do not expect shortcuts inside USB, loading or protected modal dialogs.
+INFO works through supported ordinary navigation screens with a loaded playing or paused track; there is no track information to show before a track is loaded. The Home, Files, normal Settings, About, Music Support, Now Playing and PEQ guide paths are covered by emulator checks. Full physical shortcut qualification remains ongoing. The shortcut guide should give way to native notices, lock and sleep. Do not expect shortcuts inside USB, loading or protected modal dialogs.
 
 Use the normal Back action to leave the shortcut destination. Returning from Track Info opened from About currently returns to the Settings list rather than reopening About itself.
 

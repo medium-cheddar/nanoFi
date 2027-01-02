@@ -10,7 +10,7 @@
 
 **Classic character. Modern fidelity.**
 
-[Explore the interactive OLED studio](https://nanofi.pages.dev/) · [Installation](docs/INSTALL.md) · [Changelog](docs/CHANGELOG.md) · [PEQ guide](docs/PEQ_GUIDE.md) · [Shortcuts](docs/SHORTCUTS.md) · [Recovery](docs/RECOVERY.md)
+**[Download nanoFi RC-01](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01)** · [Explore the interactive OLED studio](https://nanofi.pages.dev/) · [Installation](docs/INSTALL.md) · [Changelog](docs/CHANGELOG.md) · [PEQ guide](docs/PEQ_GUIDE.md) · [Shortcuts](docs/SHORTCUTS.md) · [Recovery](docs/RECOVERY.md)
 
 [Sound](#sound-comes-first) · [Visualizers & startup](#make-it-yours) · [Power](#the-battery-has-better-things-to-do) · [Navigation](#less-waiting-more-listening) · [Roadmap](#roadmap)
 
@@ -40,7 +40,7 @@ A little player with room for your own sound.
 - Native Graphic EQ, Custom EQ and DAC filters.
 - EQ Off for unaltered PCM on the tested paths.
 
-PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample rates bypass PEQ. The published development source applies a new preset on the next compatible track. RC-01 adds live switching for compatible tracks; final hardware acceptance is in progress. Detailed settings are edited in the preset file. [PEQ guide](docs/PEQ_GUIDE.md).
+PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample rates bypass PEQ. The published development source applies a new preset on the next compatible track. RC-01 adds live switching for compatible tracks; full physical qualification remains ongoing. Detailed settings are edited in the preset file. [PEQ guide](docs/PEQ_GUIDE.md).
 
 ## Make it yours.
 
@@ -88,7 +88,7 @@ nanoFi reduces repeated directory traversal when returning to a folder or choosi
 
 ## Roadmap
 
-V1 is in development. RC-01 is our first community release candidate, currently in final acceptance testing. The published development source remains available; release assets will appear on [GitHub Releases](https://github.com/medium-cheddar/nanoFi/releases) when approved.
+V1 is in development. RC-01 is our first public community prerelease. [Download RC-01](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01) for the prebuilt IMG and matching rollback. Boot and timed LRC lyrics were confirmed on hardware; full physical qualification continues.
 
 ### What we have
 
@@ -122,7 +122,7 @@ Some of the best things are still to come.
 
 ## Project details
 
-Built for the **FiiO SNOWSKY Echo Nano**, using official firmware V3.0.0 and the NaniteCFW foundation. Development source and patch tooling are available now; see GitHub Releases for approved firmware packages when published.
+Built for the **FiiO SNOWSKY Echo Nano**, using official firmware V3.0.0 and the NaniteCFW foundation. Development source and patch tooling are available now; [Download the prebuilt RC-01 package](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01); the public development source is an earlier snapshot.
 
 [Build and installation](docs/INSTALL.md) · [Full roadmap](docs/ROADMAP.md) · [Known issues](docs/KNOWN_ISSUES.md) · [Source provenance](SOURCE.md)
 

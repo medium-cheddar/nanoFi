@@ -1,6 +1,6 @@
 # PEQ guide
 
-RC-01 is undergoing final acceptance. These steps describe preset import in the release candidate; the published source is an earlier development snapshot.
+RC-01 is a community prerelease; full hardware qualification remains ongoing. These steps describe preset import in the release candidate; the published source is an earlier development snapshot.
 
 1. Export a compatible Equalizer APO TXT preset from Squiglink or another compatible tool, or use a verified EQB preset.
 2. Copy the file into the microSD card’s /EQ/ folder and choose its name on the Nano.

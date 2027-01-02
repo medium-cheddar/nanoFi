@@ -1,6 +1,6 @@
 # Roadmap
 
-V1 is in development. RC-01 is in final acceptance; development source is available and approved release assets will appear on [GitHub Releases](https://github.com/medium-cheddar/nanoFi/releases).
+V1 is in development. [RC-01 community prerelease](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01) is available; full physical qualification continues.
 
 ### What we have
 
