@@ -95,38 +95,11 @@ nanoFi reduces repeated directory traversal when returning to a folder or choosi
 
 ## Roadmap
 
-V1 is in development. RC-01 is our first public community prerelease. [Download RC-01](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01) for the prebuilt IMG and matching rollback. Boot and timed LRC lyrics were confirmed on hardware; full physical qualification continues.
+[RC-01 is available](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01) as a community prerelease. Boot and timed lyrics were confirmed on hardware; full physical qualification continues.
 
-### What we have
+Next: expanded Hi-Res EQ, gapless playback, faster folder and library performance, larger libraries, improved battery reporting, on-device PEQ editing, more playback options and personalization.
 
-- [x] Drag-and-drop 10-band PEQ, persistent presets and live switching on supported tracks (physical qualification ongoing)
-- [x] Native Graphic EQ and audio controls
-- [x] Playback clock and idle optimizations
-- [x] Level, Needle VU and Spectrum
-- [x] Selectable startup themes, dedicated Track Info and wider battery gauge
-- [x] INFO / PEQ / HOME shortcut guide (physical qualification ongoing)
-- [x] Reduced redundant folder traversal
-
-### What we want
-
-- [ ] **RC-01:** Complete physical validation of live PEQ switching and On/Off during compatible playback; selected emulator cases pass.
-- [ ] Native high-resolution PEQ through 192 kHz where measured DSP capacity permits; adaptive clock scaling only within verified limits.
-- [ ] Final physical validation of INFO / PEQ / HOME shortcuts across ordinary screens (Power + Previous / Next / Play). Track Info remains; expanded playback Stats is deferred.
-- [ ] Controlled battery benchmarks with matched FLAC playlists, PEQ Off/On, and mixed-library real-world playback.
-- [ ] RC1 physical validation, including album/shuffle integrity, refresh animation and audio-label typography.
-- [ ] On-device PEQ adjustment
-- [ ] **V1.1 target:** Direct Squiglink Device PEQ integration via WebHID — tune in your browser and sync to the Nano, using the existing ecosystem rather than a separate nanoFi editor. Device protocol compatibility remains to be verified.
-- [ ] Full battery-runtime and charging measurements, including reliable percentage reporting
-- [ ] Faster first play from a new folder
-- [ ] Reliable shuffle, resume and gapless playback
-- [ ] Settings and preset backup and restore
-- [ ] User-created startup and shutdown animations, with an accessible authoring and import workflow
-- [ ] Refined charging, USB and shutdown graphics
-- [ ] Tape Transport and Warp Starfield visual modes
-- [ ] Nostalgic Easter eggs
-- [ ] Further code, navigation and power optimization
-
-Some of the best things are still to come.
+See the [full roadmap](docs/ROADMAP.md) for shipped features, qualification gates and future work.
 
 ## Project details
 
