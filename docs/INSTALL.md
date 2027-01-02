@@ -4,7 +4,7 @@
 
 ## Before you begin
 
-- This release is intended for the **SNOWSKY Echo Nano**. It is based on the V3.0.0 firmware, not a different Echo model. Check the release notes for tested starting versions before upgrading; do not assume compatibility with every custom firmware.
+- This release is intended for the **SNOWSKY Echo Nano**. It is based on the V3.0.0 firmware, not a different Echo model. Full cross-firmware installation compatibility has not been established. Do not assume that every previous custom build or stock version can be upgraded.
 - Charge the player, back up music and any important settings, and remove the microSD card. Do not proceed if internal storage is not mounting normally.
 - Download the approved RC-01 package from the [nanoFi releases page](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01). Extract it. No local build is required.
 - Confirm the extracted image SHA-256 against that release's published checksum. Do not use a mismatched or incomplete file. The file name used in the tested updater path is `NANOV300.IMG`; use only the release's exact instructions.

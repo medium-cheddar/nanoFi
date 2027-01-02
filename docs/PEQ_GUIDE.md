@@ -6,7 +6,7 @@ RC-01 is a community prerelease; full hardware qualification remains ongoing. Th
 2. Copy the file into the microSD card’s /EQ/ folder and choose its name on the Nano.
 3. Start a compatible track. The selection is retained across restarts. Select Off to bypass PEQ.
 
-The current engine uses up to ten Q28 parametric bands and an adjustable preset preamp. Supported playback is stereo 16- or 24-bit WAV and FLAC at 44.1 or 48 kHz. Other rates bypass PEQ. A successful import does not establish that a track runs at a supported rate. Native Graphic EQ and its factory presets are retained; expanded high-rate EQ is not qualified.
+RC-01 supports up to ten parametric bands with Q28 precision, eight filter types, a preset preamp and up to eight persistent named presets. Supported playback is stereo 16- or 24-bit WAV and FLAC at 44.1 or 48 kHz. Other rates bypass PEQ. A successful import does not establish that a track runs at a supported rate. Native Graphic EQ and its factory presets are retained. Graphic EQ and PEQ are mutually exclusive; selecting Off bypasses PEQ. Expanded high-rate EQ is not qualified.
 
 RC-01 includes live preset-switching work for supported tracks. Until the final hardware check passes, do not assume that a change is applied immediately or that switching is glitch-free. Track Info indicates the active named PEQ preset when the name can be represented, PEQ ON, PEQ BYPASS, GEQ or EQ OFF as applicable.
 

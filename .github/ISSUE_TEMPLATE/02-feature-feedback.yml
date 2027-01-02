@@ -1,92 +1,22 @@
-name: "Feature request / general feedback"
-description: "Suggest a feature, share usability feedback, or report something that worked well."
+name: "Share feedback or an idea"
+description: "Tell us what works well or what would make nanoFi better."
 title: "[Feedback] "
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping shape nanoFi. Check the [roadmap](https://github.com/medium-cheddar/nanoFi/blob/main/docs/ROADMAP.md) and [existing issues](https://github.com/medium-cheddar/nanoFi/issues) first. One suggestion per issue, please.
-        If a feature causes a fault, use the RC / firmware bug form instead.
-        This report is public. No serial numbers, personal contact details, private filenames, personal recordings or unsanitized logs.
-  - type: dropdown
-    id: feedback_type
-    attributes:
-      label: "Feedback type"
-      options:
-        - "New feature request"
-        - "Improvement to existing feature"
-        - "Usability feedback"
-        - "Positive feedback / what works"
-        - "Other"
-    validations:
-      required: true
+        Good, bad or somewhere in between — a few lines are plenty. The [roadmap](https://github.com/medium-cheddar/nanoFi/blob/main/docs/ROADMAP.md) shows what's planned. This report is public; please leave out personal details and private files.
   - type: input
     id: build
     attributes:
-      label: "nanoFi version and build / commit"
-      description: "Copy the complete About build/version or release tag; Unknown or Not tested is fine."
-    validations:
-      required: true
-  - type: input
-    id: device
+      label: "Version / build (optional)"
+  - type: textarea
+    id: feedback
     attributes:
-      label: "Player model"
-      description: "No serial number. Unknown or Not tested is fine."
-      placeholder: "FiiO SNOWSKY Echo Nano"
-    validations:
-      required: true
-  - type: input
-    id: stock
-    attributes:
-      label: "Stock firmware version / installation baseline"
-      description: "Enter Unknown or Not tested if unsure."
-    validations:
-      required: true
-  - type: dropdown
-    id: area
-    attributes:
-      label: "Affected area"
-      options:
-        - "Sound / EQ"
-        - "Display / visualizers"
-        - "Navigation / shortcuts"
-        - "Library / playback"
-        - "Power / battery"
-        - "Storage / USB"
-        - "Setup / documentation"
-        - "Other"
+      label: "What worked well or what would you change?"
     validations:
       required: true
   - type: textarea
     id: context
     attributes:
-      label: "Usage context"
-      description: "Screen, playback state, shortcut, format/rate/bit depth and PEQ or graphic EQ state if relevant. Unknown / Not applicable is fine."
-    validations:
-      required: true
-  - type: textarea
-    id: suggestion
-    attributes:
-      label: "What would you change, or what worked well?"
-      description: "Describe the requested behavior or the experience you liked."
-    validations:
-      required: true
-  - type: textarea
-    id: benefit
-    attributes:
-      label: "Why does it matter?"
-      description: "How would this improve listening, navigation, or daily use? Share any workaround you use today."
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: "Optional example or sanitized evidence"
-      description: "Public reference links or a sanitized screenshot; do not include personal data, media, firmware images or private assets."
-  - type: checkboxes
-    id: public_confirmation
-    attributes:
-      label: "Before submitting"
-      options:
-        - label: "I understand this is a public report and have removed personal or sensitive information."
-          required: true
+      label: "Anything else (optional)"
