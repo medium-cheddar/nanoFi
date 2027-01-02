@@ -34,13 +34,14 @@ Our ambition is simple: make the Echo Nano one of the finest retro-inspired musi
 
 A little player with room for your own sound.
 
-- **Drag-and-drop 10-band parametric EQ** with preamp.
+- **10-band parametric EQ** with preamp and eight supported filter types.
+- Live preset switching on supported tracks, with up to eight named, persistent presets.
 - Export a compatible EQ preset from [Squiglink](https://squig.link/) or your preferred EQ tool, then copy the `.txt` (Equalizer APO format) or `.eqb` file into `/EQ/` on microSD. Choose your named preset on the player.
-- Preset selection retained across restarts.
-- Native Graphic EQ, Custom EQ and DAC filters.
+- Preset selection retained across restarts; drag-and-drop TXT/EQB import.
+- Native Graphic EQ, Custom EQ, factory presets and DAC filters. Graphic EQ and PEQ operate separately.
 - EQ Off for unaltered PCM on the tested paths.
 
-PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample rates bypass PEQ. The published development source applies a new preset on the next compatible track. RC-01 adds live switching for compatible tracks; full physical qualification remains ongoing. Detailed settings are edited in the preset file. [PEQ guide](docs/PEQ_GUIDE.md).
+RC-01 PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample rates bypass PEQ. Live preset switching is included for supported tracks; full physical qualification remains ongoing. The public development source is an earlier snapshot in which presets take effect on the next compatible track. [PEQ guide](docs/PEQ_GUIDE.md).
 
 ## Make it yours.
 
@@ -52,9 +53,15 @@ PEQ supports stereo 16-bit and 24-bit WAV/FLAC at 44.1 and 48 kHz. Higher sample
 - **Track Info:** CD Quality, Lossless Audio and Hi-Res Audio badges; RC-01 also adds Lossy Audio metadata where available.
 - **RC-01 Shortcuts:** hold Power for the INFO, PEQ and HOME guide. Press Previous, Next or Play while holding Power for the corresponding action. INFO requires a loaded track; ordinary navigation screens are supported in emulator testing.
 - **Native lyrics:** matching timed `.lrc` sidecars beside music files; confirmed on the RC-01 test device.
-- **Startup:** original nanoFi Signature, stock SnowSky and Off. The source includes a user-supplied custom asset slot.
+- **Startup:** nanoFi, Walkman, SnowSky and Off.
+- **Display:** wider four-bar battery gauge, eight brightness levels and Screen Rotate.
+- **MD Stereo:** signature stereo level display.
 
-<p align="center"><img src="./branding/promo/readme/audio-badges.png" alt="CD Quality, Lossless Audio and Hi-Res Audio — native Track Info and audio-quality badges" width="720"></p>
+<p align="center"><img src="./branding/promo/readme/rc01-quality-badges.png" alt="CD Quality, Lossless Audio and Hi-Res Audio — native Track Info and audio-quality badges" width="720"></p>
+
+<p align="center"><a href="https://nanofi.pages.dev/guide/"><img src="./branding/promo/readme/rc01-control-previews.png" alt="RC-01 shortcut map, Parametric EQ and Now Playing with the wider battery gauge" width="760"></a></p>
+
+[Controls & user guide](https://nanofi.pages.dev/guide/)
 
 
 **Startup in motion**
@@ -92,11 +99,12 @@ V1 is in development. RC-01 is our first public community prerelease. [Download 
 
 ### What we have
 
-- [x] Drag-and-drop 10-band PEQ and persistent named presets
+- [x] Drag-and-drop 10-band PEQ, persistent presets and live switching on supported tracks (physical qualification ongoing)
 - [x] Native Graphic EQ and audio controls
 - [x] Playback clock and idle optimizations
 - [x] Level, Needle VU and Spectrum
-- [x] Selectable startup themes and original audio quality badges
+- [x] Selectable startup themes, dedicated Track Info and wider battery gauge
+- [x] INFO / PEQ / HOME shortcut guide (physical qualification ongoing)
 - [x] Reduced redundant folder traversal
 
 ### What we want
@@ -137,11 +145,5 @@ To FiiO and SNOWSKY for giving us this charming little player. To Marek Pleskac 
 **Less distraction. More music.**
 
 A little passion project by [medium_cheddar](https://medium-cheddar.pages.dev/).
-
-A few nostalgic Easter eggs for those who grew up in the ’80s and ’90s.
-
-**コナミコマンド** — *Konami Komando.*
-
-**IYKYK.**
 
 </div>
