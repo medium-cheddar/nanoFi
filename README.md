@@ -4,13 +4,13 @@
 
 </div>
 
-<p align="center"><a href="https://nanofi.pages.dev/"><img src="./branding/promo/readme/hero-original.gif" alt="nanoFi — Classic character. Modern fidelity. Animated native OLED Signature." width="800"></a></p>
+<p align="center"><a href="https://nanofi.pages.dev/"><img src="./branding/promo/readme/hero-rc01.gif" alt="nanoFi — Classic character. Modern fidelity. Animated RC-01 OLED feature showcase." width="800"></a></p>
 
 <div align="center">
 
 **Classic character. Modern fidelity.**
 
-**[Download nanoFi RC-01](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01)** · [Explore the interactive OLED studio](https://nanofi.pages.dev/) · [Installation](docs/INSTALL.md) · [Changelog](docs/CHANGELOG.md) · [PEQ guide](docs/PEQ_GUIDE.md) · [Shortcuts](docs/SHORTCUTS.md) · [Recovery](docs/RECOVERY.md)
+**[Download nanoFi RC-01](https://github.com/medium-cheddar/nanoFi/releases/tag/RC-01)** · [Explore the interactive OLED studio](https://nanofi.pages.dev/) · [Installation](docs/INSTALL.md) · [Changelog](docs/CHANGELOG.md) · [PEQ guide](docs/PEQ_GUIDE.md) · [Controls & shortcuts](docs/SHORTCUTS.md) · [Recovery](docs/RECOVERY.md)
 
 [Sound](#sound-comes-first) · [Visualizers & startup](#make-it-yours) · [Power](#the-battery-has-better-things-to-do) · [Navigation](#less-waiting-more-listening) · [Roadmap](#roadmap)
 

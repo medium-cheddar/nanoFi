@@ -1,4 +1,8 @@
-# Shortcuts
+# Controls & shortcuts
+
+[![nanoFi RC-01 controls guide](../branding/promo/readme/rc01-controls-guide.png)](../branding/promo/readme/rc01-controls-guide.png)
+
+[Open the full controls guide and text version on the website](https://nanofi.pages.dev/guide/).
 
 Hold Power briefly to display the shortcut guide. Release it to return to your normal screen. With Combo Mode enabled in System Settings:
 
