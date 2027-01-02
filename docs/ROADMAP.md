@@ -33,13 +33,13 @@
 
 ### Power and personalization
 
-- [ ] Reliable battery percentage reporting and measured power efficiency.
+- [ ] Reliable battery percentage reporting and measured power efficiency; adaptive clock scaling only within verified limits.
 - [ ] Refined charging, USB and shutdown graphics.
 - [ ] User-created startup and shutdown animations with an accessible import workflow.
 - [ ] More visualizations, including Tape Transport and Warp Starfield; nostalgic Easter eggs.
 - [ ] Further code, navigation and power optimization.
 
-### Longer-term target
+### V1.1 target
 
 - [ ] Direct Squiglink Device PEQ integration via WebHID, subject to device and browser compatibility, safe transfer and persistence verification.
 
